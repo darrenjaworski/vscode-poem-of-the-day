@@ -4,9 +4,8 @@ An extension to provide you with a daily dose of poetry while you're coding.
 
 ---
 
-[![Visual Studio Marketplace Version](https://img.shields.io/visual-studio-marketplace/v/darrenjaworski.poem-of-the-day?color=blue&logo=visual-studio)](https://marketplace.visualstudio.com/items?itemName=darrenjaworski.poem-of-the-day&WT.mc_id=darrenjaworski)
-[![Visual Studio Marketplace Installs](https://img.shields.io/visual-studio-marketplace/i/darrenjaworski.poem-of-the-day?logo=visualstudio)](https://marketplace.visualstudio.com/items?itemName=darrenjaworski.poem-of-the-day&WT.mc_id=darrenjaworski)
-[![Visual Studio Marketplace Downloads](https://img.shields.io/visual-studio-marketplace/d/darrenjaworski.poem-of-the-day?logo=visualstudio)](https://marketplace.visualstudio.com/items?itemName=darrenjaworski.poem-of-the-day&WT.mc_id=darrenjaworski)
+[![CI](https://github.com/darrenjaworski/vscode-poem-of-the-day/actions/workflows/ci.yml/badge.svg)](https://github.com/darrenjaworski/vscode-poem-of-the-day/actions/workflows/ci.yml)
+[![Release](https://github.com/darrenjaworski/vscode-poem-of-the-day/actions/workflows/release.yml/badge.svg)](https://github.com/darrenjaworski/vscode-poem-of-the-day/actions/workflows/release.yml)
 
 ## Installation
 
@@ -26,7 +25,7 @@ With VS Code open, launch VS Code Quick Open (`Ctrl+P` on Windows/Linux or `Cmd(
 
 A daily poem is just a click away in the lower left of your toolbar. Happy coding.
 
-![Poem of the Day Preview](https://raw.githubusercontent.com/darrenjaworski/poem-of-the-day/refs/heads/main/poem-of-the-day-preview.png)
+![Poem of the Day Preview](https://raw.githubusercontent.com/darrenjaworski/vscode-poem-of-the-day/refs/heads/main/poem-of-the-day-preview.png)
 
 ## Requirements
 
