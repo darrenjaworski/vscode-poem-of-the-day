@@ -4,6 +4,11 @@ All notable changes to the "poem-of-the-day" extension will be documented in thi
 
 Check [Keep a Changelog](http://keepachangelog.com/) for recommendations on how to structure this file.
 
+## [1.0.9] - 2026-11-14
+
+- chore: update dependencies (TypeScript 6, ESLint 10, typescript-eslint 8.72, esbuild 0.28, @vscode/test-electron 3)
+- ci: add CI workflow (checks, integration tests, `.vsix` packaging) and tag-triggered GitHub Release workflow
+
 ## [1.0.8]
 
 - chore: minor/patch dependency updates
